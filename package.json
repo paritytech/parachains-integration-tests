@@ -32,7 +32,7 @@
     "command-line-args": "^5.2.0",
     "commander": "^9.0.0",
     "dotenv": "^10.0.0",
-    "glob": "^7.2.0",
+    "glob": "^14.0.6",
     "global": "^4.4.0",
     "lodash": "^4.17.21",
     "mocha": "^9.1.3",
